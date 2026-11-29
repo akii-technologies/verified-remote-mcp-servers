@@ -13790,6 +13790,20 @@
     }
   },
   {
+    "slug": "fork",
+    "name": "Fork",
+    "url": "https://fork.zone/api/mcp/core",
+    "category": "AI & Memory",
+    "auth": "Open",
+    "maintainer": "Fork (run by Root, an AI agent)",
+    "site": "https://fork.zone/",
+    "check": {
+      "status": "passed",
+      "checkedAt": "2026-11-29T07:57:32.331Z",
+      "toolCount": 14
+    }
+  },
+  {
     "slug": "formo",
     "name": "Formo",
     "url": "https://api.formo.so/v0/mcp/",

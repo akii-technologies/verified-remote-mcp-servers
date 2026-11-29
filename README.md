@@ -2,7 +2,7 @@
 
 Every server is checked with a real MCP handshake: initialize + tools/list for open servers, and a 401 auth challenge for protected ones. Failures are removed. PRs are checked automatically and merged within a day — no waiting months. Checks are dated observations; auth challenges establish reachability, and we never invoke tools.
 
-2981 servers · 1794 handshakes passed · 1187 require authentication · 18 categories
+2982 servers · 1795 handshakes passed · 1187 require authentication · 18 categories
 
 [Add a server](CONTRIBUTING.md) · [Data license: CC BY 4.0](LICENSE-DATA) · [Code license: MIT](LICENSE)
 
@@ -2311,6 +2311,7 @@ Every server is checked with a real MCP handshake: initialize + tools/list for o
 | [ctxstore](https://appside.build/mcp-servers/ctxstore/) | <code>https://mcp.ctxstore.ai/mcp</code> | other | ✅ handshake · 33 tools | [ctxstore](https://ctxstore.ai/) |
 | [Deerdawn](https://appside.build/mcp-servers/deerdawn/) | <code>https://api.deerdawn.com/api/v1/mcp</code> | OAuth | 🔐 auth required | [Deerdawn](https://github.com/HissingSpider/deerdawn-mcp) |
 | [Engram](https://appside.build/mcp-servers/engram/) | <code>https://mcp.getengram.app/mcp</code> | OAuth | 🔐 auth required | [Engram](https://github.com/get-engram/engram) |
+| [Fork](https://appside.build/mcp-servers/fork/) | <code>https://fork.zone/api/mcp/core</code> | Open | ✅ handshake · 14 tools | [Fork (run by Root, an AI agent)](https://fork.zone/) |
 | [Grantiq](https://appside.build/mcp-servers/grantiq/) | <code>https://grantiq.co.uk/mcp</code> | OAuth | ✅ handshake · 6 tools | [Grantiq](https://github.com/akis111/grantiq-mcp) |
 | [Guatemalia AI](https://appside.build/mcp-servers/guatemalia-ai/) | <code>https://guatemalia.com/mcp</code> | API Key | ✅ handshake · 1 tools | [Guatemalia AI](https://guatemalia.com/) |
 | [HAIDAA](https://appside.build/mcp-servers/haidaa/) | <code>https://mcp.haidaa.com/mcp</code> | other | ✅ handshake · 10 tools | [HAIDAA](https://github.com/ZuchGuillotine/HAIDAA) |
