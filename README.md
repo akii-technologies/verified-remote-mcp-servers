@@ -2,7 +2,7 @@
 
 Every server is checked with a real MCP handshake: initialize + tools/list for open servers, and a 401 auth challenge for protected ones. Failures are removed. PRs are checked automatically and merged within a day — no waiting months. Checks are dated observations; auth challenges establish reachability, and we never invoke tools.
 
-2982 servers · 1795 handshakes passed · 1187 require authentication · 18 categories
+2983 servers · 1795 handshakes passed · 1188 require authentication · 18 categories
 
 [Add a server](CONTRIBUTING.md) · [Data license: CC BY 4.0](LICENSE-DATA) · [Code license: MIT](LICENSE)
 
@@ -1069,6 +1069,7 @@ Every server is checked with a real MCP handshake: initialize + tools/list for o
 | [News Api](https://appside.build/mcp-servers/news-api/) | <code>https://mcp.apitube.io/</code> | other | ✅ handshake · 2 tools | [News Api](https://github.com/apitube/news-api-mcp) |
 | [Openmapp](https://appside.build/mcp-servers/openmapp/) | <code>https://www.openmapp.com/mcp</code> | other | ✅ handshake · 5 tools | [Openmapp](https://github.com/burmanharry/openmapp) |
 | [Outrank](https://appside.build/mcp-servers/outrank/) | <code>https://www.outrank.so/api/mcp</code> | other | 🔐 auth required | [Outrank](https://www.outrank.so/docs/mcp) |
+| [Poptin](https://appside.build/mcp-servers/poptin/) | <code>https://mcp.popt.in/mcp</code> | OAuth | 🔐 auth required | [Poptin](https://www.poptin.com/mcp/) |
 | [Porteur](https://appside.build/mcp-servers/porteur/) | <code>https://porteur.ai/mcp</code> | OAuth | 🔐 auth required | [Porteur](https://porteur.ai/) |
 | [Prends](https://appside.build/mcp-servers/prends/) | <code>https://prends.app/mcp</code> | OAuth | 🔐 auth required | [Smarter Futures LLC](https://prends.app/) |
 | [Proofsource](https://appside.build/mcp-servers/proofsource/) | <code>https://app.proofsource.co/v1/mcp</code> | OAuth | ✅ handshake · 15 tools | [Proofsource](https://proofsource.co/ai-assistants) |

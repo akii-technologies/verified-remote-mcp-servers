@@ -28042,6 +28042,20 @@
     }
   },
   {
+    "slug": "poptin",
+    "name": "Poptin",
+    "url": "https://mcp.popt.in/mcp",
+    "category": "Marketing & SEO",
+    "auth": "OAuth",
+    "maintainer": "Poptin",
+    "site": "https://www.poptin.com/mcp/",
+    "check": {
+      "status": "auth_required",
+      "checkedAt": "2026-11-29T10:26:42.681Z",
+      "toolCount": null
+    }
+  },
+  {
     "slug": "porch",
     "name": "Porch",
     "url": "https://porch.okibi.ai/mcp",
