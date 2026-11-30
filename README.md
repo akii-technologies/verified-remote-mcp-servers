@@ -2,7 +2,7 @@
 
 Every server is checked with a real MCP handshake: initialize + tools/list for open servers, and a 401 auth challenge for protected ones. Failures are removed. PRs are checked automatically and merged within a day — no waiting months. Checks are dated observations; auth challenges establish reachability, and we never invoke tools.
 
-2984 servers · 1795 handshakes passed · 1189 require authentication · 18 categories
+2985 servers · 1795 handshakes passed · 1190 require authentication · 18 categories
 
 [Add a server](CONTRIBUTING.md) · [Data license: CC BY 4.0](LICENSE-DATA) · [Code license: MIT](LICENSE)
 
@@ -1018,6 +1018,7 @@ Every server is checked with a real MCP handshake: initialize + tools/list for o
 | [AppSkyline App Rankings](https://appside.build/mcp-servers/appskyline-app-rankings/) | <code>https://mcp.appskyline.com/mcp</code> | other | ✅ handshake · 16 tools | [AppSkyline App Rankings](https://www.appskyline.com/developers/) |
 | [Askline](https://appside.build/mcp-servers/askline/) | <code>https://askline.ai/mcp</code> | other | 🔐 auth required | [Askline](https://askline.ai/) |
 | [Asoatlas](https://appside.build/mcp-servers/mcp-9/) | <code>https://asoatlas.com/mcp</code> | OAuth | 🔐 auth required | [Mcp](https://github.com/asoatlas/mcp) |
+| [ASOClimb](https://appside.build/mcp-servers/asoclimb/) | <code>https://asoclimb.com/mcp</code> | OAuth | 🔐 auth required | [ASOClimb](https://asoclimb.com/) |
 | [Asohawk](https://appside.build/mcp-servers/asohawk/) | <code>https://asohawk.cc/api/mcp</code> | other | 🔐 auth required | [Asohawk](https://github.com/prodocik/asohawk) |
 | [AXL](https://appside.build/mcp-servers/axl/) | <code>https://app.axl.tech/mcp</code> | other | 🔐 auth required | [AXL](https://axl.tech/) |
 | [BacklinkGenie](https://appside.build/mcp-servers/backlinkgenie/) | <code>https://app.backlinkgenie.com/mcp</code> | OAuth | 🔐 auth required | [BacklinkGenie](https://backlinkgenie.com/) |
