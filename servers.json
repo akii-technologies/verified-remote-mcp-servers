@@ -3976,6 +3976,20 @@
     }
   },
   {
+    "slug": "atoa",
+    "name": "Atoa",
+    "url": "https://mcp.atoa.me/mcp",
+    "category": "Finance & Payments",
+    "auth": "API Key",
+    "maintainer": "Atoa",
+    "site": "https://docs.paywithatoa.com/mcp-server",
+    "check": {
+      "status": "auth_required",
+      "checkedAt": "2026-11-30T11:15:57.835Z",
+      "toolCount": null
+    }
+  },
+  {
     "slug": "ats-jobs",
     "name": "Ats Jobs",
     "url": "https://companyfacts.dev/mcp",

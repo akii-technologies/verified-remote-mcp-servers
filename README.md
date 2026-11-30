@@ -2,7 +2,7 @@
 
 Every server is checked with a real MCP handshake: initialize + tools/list for open servers, and a 401 auth challenge for protected ones. Failures are removed. PRs are checked automatically and merged within a day — no waiting months. Checks are dated observations; auth challenges establish reachability, and we never invoke tools.
 
-2983 servers · 1795 handshakes passed · 1188 require authentication · 18 categories
+2984 servers · 1795 handshakes passed · 1189 require authentication · 18 categories
 
 [Add a server](CONTRIBUTING.md) · [Data license: CC BY 4.0](LICENSE-DATA) · [Code license: MIT](LICENSE)
 
@@ -1166,6 +1166,7 @@ Every server is checked with a real MCP handshake: initialize + tools/list for o
 | [Arche](https://appside.build/mcp-servers/arche/) | <code>https://api.arche.fi/mcp</code> | other | 🔐 auth required | [Arche](https://arche.fi/) |
 | [Ashr Rank](https://appside.build/mcp-servers/ashr-rank/) | <code>https://comp.ashr.io/mcp</code> | other | ✅ handshake · 4 tools | [Ashr Rank](https://rank.ashr.io/) |
 | [Askrentai](https://appside.build/mcp-servers/askrentai/) | <code>https://api.askrentai.com/mcp</code> | other | 🔐 auth required | [Askrentai](https://github.com/brianmenold/askrentai-mcp) |
+| [Atoa](https://appside.build/mcp-servers/atoa/) | <code>https://mcp.atoa.me/mcp</code> | API Key | 🔐 auth required | [Atoa](https://docs.paywithatoa.com/mcp-server) |
 | [Ausecon](https://appside.build/mcp-servers/ausecon/) | <code>https://mcp.auseconmcp.com/mcp</code> | API Key | ✅ handshake · 14 tools | [Ausecon](https://github.com/AnthonyPuggs/ausecon-mcp-server) |
 | [Ava Advisor](https://appside.build/mcp-servers/ava-advisor/) | <code>https://mcp.ava.fund/mcp</code> | other | 🔐 auth required | [Ava Advisor](https://ava.fund/) |
 | [Before the Lot](https://appside.build/mcp-servers/before-the-lot/) | <code>https://beforethelot.com/mcp</code> | Open | ✅ handshake · 16 tools | [Volocent Labs](https://beforethelot.com/) |
